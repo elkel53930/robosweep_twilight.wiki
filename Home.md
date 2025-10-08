@@ -2,11 +2,11 @@ Welcome to the robosweep_twilight wiki!
 
 # 機体外観
 
-<img width="776" height="587" alt="image" src="https://github.com/user-attachments/assets/09840c6f-64da-4db2-b02b-a601f1c87cea" />
+<img alt="CAD image" src="https://github.com/user-attachments/assets/09840c6f-64da-4db2-b02b-a601f1c87cea" />
 
 # ブロック図
 
-<img width="2517" height="1342" alt="image" src="https://github.com/user-attachments/assets/bc09896f-2666-4a00-b461-6f58b4e0272f" />
+<img alt="Block diagram" src="https://github.com/user-attachments/assets/bc09896f-2666-4a00-b461-6f58b4e0272f" />
 
 # メイン基板 回路図
 
