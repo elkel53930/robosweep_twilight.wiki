@@ -10,6 +10,5 @@ Welcome to the robosweep_twilight wiki!
 
 # メイン基板 回路図
 
-
-![main_board](https://github.com/user-attachments/assets/0c62896b-91bc-41ca-a25a-fef6abd4e55e)
-![main_board-Power](https://github.com/user-attachments/assets/4fdd80ca-3528-415b-b861-454448dbf11b)
+![main_board](https://github.com/user-attachments/assets/9944b6cb-e767-4123-b7ca-146ee1036cab)
+![main_board-Power](https://github.com/user-attachments/assets/d92097ed-aeef-4b3d-ad2a-6a79e0d70494)
