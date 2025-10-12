@@ -6,7 +6,7 @@ Welcome to the robosweep_twilight wiki!
 
 # ブロック図
 
-<img alt="Block diagram" src="https://github.com/user-attachments/assets/bc09896f-2666-4a00-b461-6f58b4e0272f" />
+<img width="2855" height="1535" alt="image" src="https://github.com/user-attachments/assets/9d458d58-2064-40db-93e4-c74bc20cd0c4" />
 
 # メイン基板 回路図
 
